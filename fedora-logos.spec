@@ -1,7 +1,7 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
-Version:	34.0.4
-Release:	2%{?dist}
+Version:	35.0.0
+Release:	1%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://releases.pagure.org/fedora-logos/fedora-logos-%{version}.tar.xz
 License:	Licensed only for approved usage, see COPYING for details.
@@ -211,7 +211,7 @@ install -p -m 644 anaconda/fedora.css %{buildroot}%{_datadir}/anaconda/pixmaps/
 
 # Variant Anaconda art
 pushd anaconda
-for i in atomic cloud server workstation ; do
+for i in atomic cloud server silverblue workstation ; do
   cp -a $i $RPM_BUILD_ROOT%{_datadir}/anaconda/pixmaps/
 done
 popd
@@ -390,6 +390,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Fri Oct  8 2021 Tom Callaway <spot@fedoraproject.org> - 35.0.0-1
+- add silverblue files
+
 * Wed Jul 21 2021 Fedora Release Engineering <releng@fedoraproject.org> - 34.0.4-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
 
