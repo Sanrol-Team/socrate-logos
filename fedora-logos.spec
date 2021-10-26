@@ -1,7 +1,7 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
 Version:	35.0.0
-Release:	1%{?dist}
+Release:	2%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://releases.pagure.org/fedora-logos/fedora-logos-%{version}.tar.xz
 License:	Licensed only for approved usage, see COPYING for details.
@@ -34,7 +34,7 @@ redistribution of this package and its contents.
 Summary:	Fedora-related icons and pictures used by httpd
 Provides:	system-logos-httpd = %{version}-%{release}
 BuildArch:	noarch
-Recommends:	julietaula-montserrat-base-web-fonts
+Recommends:	julietaula-montserrat-fonts
 Provides:	system-logos(httpd-logo-ng)
 
 %description httpd
@@ -390,6 +390,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Tue Oct 26 2021 Parag Nemade <pnemade@fedoraproject.org> - 35.0.0-2
+- Change Recommends: from julietaula-montserrat-base-web-fonts to julietaula-montserrat-fonts
+
 * Fri Oct  8 2021 Tom Callaway <spot@fedoraproject.org> - 35.0.0-1
 - add silverblue files
 
