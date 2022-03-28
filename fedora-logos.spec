@@ -1,7 +1,7 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
-Version:	35.0.0
-Release:	3%{?dist}
+Version:	36.0.0
+Release:	1%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://releases.pagure.org/fedora-logos/fedora-logos-%{version}.tar.xz
 License:	Licensed only for approved usage, see COPYING for details.
@@ -390,6 +390,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Mon Mar 28 2022 Kevin Fenzi <kevin@scrye.com> - 36.0.0-1
+- Add bootloader logos for m1n1
+
 * Thu Jan 20 2022 Fedora Release Engineering <releng@fedoraproject.org> - 35.0.0-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
 
