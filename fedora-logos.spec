@@ -1,9 +1,11 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
 Version:	36.0.0
-Release:	1%{?dist}
+Release:	2%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://releases.pagure.org/fedora-logos/fedora-logos-%{version}.tar.xz
+# Dark background logo. https://pagure.io/fedora-logos/pull-request/22
+Source1:    https://pagure.io/fork/duffy/fedora-logos/raw/7c7e0879fbc3163115008fbe17af4c0ae1ab86b8/f/fedora/fedora_darkbackground.svg
 License:	Licensed only for approved usage, see COPYING for details.
 Provides:	redhat-logos = %{version}-%{release}
 Provides:	gnome-logos = %{version}-%{release}
@@ -72,6 +74,9 @@ used as a drop-in replacement for fedora-logos.
 
 %prep
 %autosetup -p1
+# fail if the dark background logo exists already
+test -e fedora/fedora_darkbackground.svg && false
+cp %{SOURCE1} fedora/fedora_darkbackground.svg
 
 %build
 
@@ -390,6 +395,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Mon Apr 04 2022 Nils Philippsen <nils@redhat.com> - 36.0.0-2
+- Add logo for dark backgrounds
+
 * Mon Mar 28 2022 Kevin Fenzi <kevin@scrye.com> - 36.0.0-1
 - Add bootloader logos for m1n1
 
