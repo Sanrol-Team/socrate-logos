@@ -1,7 +1,7 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
 Version:	36.0.0
-Release:	2%{?dist}
+Release:	3%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://releases.pagure.org/fedora-logos/fedora-logos-%{version}.tar.xz
 # Dark background logo. https://pagure.io/fedora-logos/pull-request/22
@@ -395,6 +395,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Thu Jul 21 2022 Fedora Release Engineering <releng@fedoraproject.org> - 36.0.0-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_37_Mass_Rebuild
+
 * Mon Apr 04 2022 Nils Philippsen <nils@redhat.com> - 36.0.0-2
 - Add logo for dark backgrounds
 
