@@ -1,7 +1,7 @@
 Name:		fedora-logos
 Summary:	Fedora-related icons and pictures
 Version:	38.1.0
-Release:	5%{?dist}
+Release:	6%{?dist}
 URL:		https://pagure.io/fedora-logos
 Source0:	https://pagure.io/fedora-logos/archive/%{version}/fedora-logos-%{version}.tar.gz
 License:	LicenseRef-Fedora-Logos
@@ -394,6 +394,9 @@ hardlink -vv %{buildroot}/usr
 
 
 %changelog
+* Wed Jul 17 2024 Fedora Release Engineering <releng@fedoraproject.org> - 38.1.0-6
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
+
 * Mon Jan 29 2024 Tom Callaway <spot@fedoraproject.org> - 38.1.0-5
 - fix BR to reflect new macro provides for kde4 macros
 
